@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <style>
+    body { font: 14px system-ui, sans-serif; margin: 0; padding: 14px 16px; width: 230px; }
+    h1 { font-size: 14px; margin: 0 0 12px; }
+    label { display: flex; align-items: center; justify-content: space-between; cursor: pointer; }
+    .switch { position: relative; width: 40px; height: 22px; }
+    .switch input { opacity: 0; width: 0; height: 0; }
+    .slider { position: absolute; inset: 0; background: #9ca3af; border-radius: 22px; transition: .15s; }
+    .slider::before { content: ""; position: absolute; width: 16px; height: 16px; left: 3px; top: 3px;
+      background: #fff; border-radius: 50%; transition: .15s; }
+    input:checked + .slider { background: #16a34a; }
+    input:checked + .slider::before { transform: translateX(18px); }
+    p { color: #6b7280; font-size: 12px; margin: 10px 0 0; }
+  </style>
+</head>
+<body>
+  <h1>RevisionDojo Exemplar Viewer</h1>
+  <label>
+    <span id="status">Functionality enabled</span>
+    <span class="switch">
+      <input type="checkbox" id="toggle">
+      <span class="slider"></span>
+    </span>
+  </label>
+  <p>github.com/pyeh/revisiondojo-exemplar-viewer</p>
+  <script src="popup.js"></script>
+</body>
+</html>
