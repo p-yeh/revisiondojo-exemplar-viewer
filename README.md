@@ -1,5 +1,5 @@
 # RevisionDojo Exemplar Viewer
-A Chromium (Chrome, Edge, Brave, etc.) extension for viewing paid IA and EE exemplars on RevisionDojo for free.
+A Chromium (Chrome, Edge, Brave, etc.) extension for viewing paid IA and EE exemplars (and their comments) on RevisionDojo for free.
 
 ## Install
 1. Download this repository as a ZIP, and extract the contents into a folder.
